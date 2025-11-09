@@ -1,0 +1,64 @@
+/* Style général du tableau */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse; /* Fusionne les bordures */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Ombre légère */
+    border-radius: 10px; /* Coins arrondis */
+}
+
+/* Style pour les cellules */
+td, th {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd; /* Bordure légère */
+    font-size: 1.2em;
+}
+
+/* Style pour les en-têtes */
+th {
+    background-color: #2980b9; /* Bleu clair */
+    color: white;
+    font-size: 1.4em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Application de la rotation de 90 degrés à la cellule contenant "RMS 1" */
+.rotate {
+    transform: rotate(90deg);
+    white-space: nowrap; /* Empêche le texte de se casser */
+    display: block; /* Nécessaire pour la rotation */
+    width: 30px; /* Définir la largeur pour s'adapter au texte */
+    height: 60px; /* Hauteur pour accueillir le texte pivoté */
+    margin-top: 10px; /* Ajuste la position verticale */
+    text-align: left; /* Alignement du texte */
+}
+
+/* Effet de survol sur les cellules */
+td:hover, th:hover {
+    background-color: #ecf0f1;
+    transition: background-color 0.3s ease;
+}
+
+/* Effet de survol pour les lignes du tableau */
+tr:hover {
+    background-color: #f1f1f1;
+    transition: background-color 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table {
+        width: 100%;
+        font-size: 1em; /* Ajuste la taille de la police sur les petits écrans */
+    }
+
+    td, th {
+        padding: 10px;
+    }
+
+    td img {
+        width: 60%; /* Réduit la taille des images sur les petits écrans */
+    }
+}

@@ -1,0 +1,96 @@
+/* Réinitialisation des marges et padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fond et style du body */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #6a11cb, #2575fc); /* Dégradé moderne */
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite; /* Animation du dégradé */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Animation du fond dégradé */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Conteneur principal */
+.container {
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    background-color: rgba(0, 0, 0, 0.5); /* Fond semi-transparent */
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Animation d'apparition du contenu */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Style pour le texte en gras */
+strong {
+    font-size: 2.5em;
+    color: #ffdb58;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    animation: textIn 1.5s ease-in-out;
+}
+
+/* Animation du texte en gras */
+@keyframes textIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Style pour le paragraphe */
+p {
+    font-size: 1.5em;
+    margin-top: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    animation: textIn 2s ease-in-out 0.5s; /* Décalage d'animation */
+}
+
+/* Effet au survol du texte */
+strong:hover {
+    color: #ff6347; /* Changer la couleur au survol */
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+/* Espacement entre les éléments */
+.container p {
+    margin-top: 10px;
+}

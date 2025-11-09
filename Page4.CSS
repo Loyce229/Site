@@ -1,0 +1,123 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général du corps de la page */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc; /* Fond clair */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header : Titre principal */
+h1 {
+    font-size: 2.8em;
+    color: #2980b9; /* Bleu clair */
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Couleur du titre au survol */
+h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 a:hover {
+    opacity: 0.8;
+}
+
+/* Espacement et couleur des sous-titres */
+h2, h3, h4 {
+    color: #2980b9;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Espacement des sections */
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Style des sections avec bordure gauche */
+section:nth-child(odd) {
+    background-color: #ecf0f1; /* Gris clair */
+}
+
+section:nth-child(even) {
+    background-color: #f9fafb; /* Gris encore plus clair */
+}
+
+/* Espacement et style des paragraphes */
+p {
+    font-size: 1.2em;
+    color: #555;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 20px 0;
+}
+
+/* Style des listes non ordonnées */
+ul {
+    margin-left: 30px;
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #2c3e50;
+}
+
+/* Style des éléments de la liste avec un effet de survol */
+ul li:hover {
+    background-color: #ecf0f1;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Image dans les listes */
+ul img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet de zoom des images */
+ul img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Mise en forme des liens */
+a {
+    color: #2980b9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #16a085;
+    text-decoration: underline;
+}
+
+/* Espacement des éléments préformatés */
+pre {
+    font-size: 1.1em;
+    text-align: center;
+    color: #2980b9;
+}
+
+/* Animation pour les titres */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(

@@ -1,0 +1,118 @@
+/* Réinitialisation du padding et margin pour tous les éléments */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style du corps de la page */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Conteneur de formulaire */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Titres des sections */
+legend {
+    font-size: 1.6em;
+    color: #2980b9;
+    margin-bottom: 20px;
+}
+
+/* Styles des labels et champs de formulaire */
+label {
+    font-size: 1.1em;
+    color: #2c3e50;
+}
+
+.form-input, .form-textarea, .form-radio, .form-submit {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.form-input, .form-textarea {
+    font-size: 1.1em;
+}
+
+.form-textarea {
+    resize: vertical;
+}
+
+/* Style pour les boutons radio */
+.form-radio {
+    width: auto;
+    margin-right: 10px;
+}
+
+/* Effet de survol pour les boutons */
+.form-submit {
+    background-color: #2980b9;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.form-submit:hover {
+    background-color: #16a085;
+}
+
+/* Mise en surbrillance des champs requis */
+input:required, select:required, textarea:required {
+    border-color: #e74c3c;
+}
+
+/* Style des messages d'erreur */
+input:invalid, select:invalid, textarea:invalid {
+    border-color: #e74c3c;
+}
+
+/* Espacement entre les sections du formulaire */
+fieldset {
+    border: 2px solid #2980b9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+fieldset legend {
+    font-weight: bold;
+}
+
+/* Responsivité - Ajustement sur mobile */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    .form-input, .form-textarea, .form-radio {
+        font-size: 1em;
+    }
+}

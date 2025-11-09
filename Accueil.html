@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Mon Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Style général de la page */
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #4ffe5e, #2f00fe);
+            font-family: 'Poppins', sans-serif;
+            color: #ffffff;
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Animation d'apparition */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        h1:hover {
+            transform: scale(1.1);
+        }
+
+        h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: rgb(238, 255, 242);
+        }
+
+        p {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px 30px;
+            border-radius: 12px;
+            width: 70%;
+            max-width: 600px;
+            font-size: 1.2em;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s ease, transform 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        p:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: scale(1.05);
+        }
+
+        /* Style du bouton */
+        .button {
+            background-color: #ff7f50;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .button:hover {
+            background-color: #ff4500;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur mon Site</h1>
+    <h3>Je m'appelle <strong>KPLOKA Josias</strong></h3>
+    <p>Bienvenue sur mon site. Cliquez sur les pages situées à gauche dans le menu pour voir leurs contenus.</p>
+    <a href="#" class="button">Voir les Pages</a>
+</body>
+</html>
+

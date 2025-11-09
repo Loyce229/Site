@@ -1,0 +1,242 @@
+/*==========================================================
+ 0. VARIABLES, RESET, FOND ET TYPOGRAPHIE GLOBALE (Dark Mode Nuit Saphir)
+==========================================================*/
+:root {
+    /* Palette de Couleurs Dark Mode Nuit Saphir */
+    --primary-color: #00d4ff; /* Bleu Ciel Vif */
+    --primary-light: #00a6c9; 
+    --text-dark: #111827; 
+    --text-light: #f1f5f9; /* Texte clair */
+    --bg-light: #1f2937; /* Gris Nuit (Fond principal) */
+    --bg-card: #374151; /* Gris Manganèse (Cartes/Sections) */
+    --bg-dark: #111827; /* Noir de Jais (Footer) */
+
+    /* Espacements et Transitions */
+    --spacing-unit: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 3rem;
+    --transition-duration: 0.3s;
+    --pill-radius: 50px; /* Coins très arrondis */
+    --shadow-intensity: 0.5; /* Ombre plus intense en Dark Mode */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-light); /* Fond sombre */
+    color: var(--text-light); /* Texte clair par défaut */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/*==========================================================
+ 1. EN-TÊTE (HEADER) ET NAVIGATION (SOMBRE et Pilule)
+==========================================================*/
+header {
+    background-color: var(--bg-card); /* Gris plus foncé pour le header */
+    /* Ombre vive pour ressortir */
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.15); 
+    padding: var(--spacing-unit) 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary-color); /* Bleu Vif */
+    font-size: 1.8em;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-light); /* Liens clairs */
+    font-weight: 500;
+    transition: color var(--transition-duration) ease, border-bottom var(--transition-duration) ease;
+    padding-bottom: 5px;
+}
+
+nav ul li a:hover,
+nav ul li a.active { 
+    color: var(--primary-color); /* Bleu Vif au survol */
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/*==========================================================
+ 2. SECTION HÉRO (HERO) - (Contraste Élevé)
+==========================================================*/
+.hero {
+    /* Fond de contraste profond */
+    background: var(--bg-dark); 
+    color: var(--text-light);
+    padding: calc(var(--spacing-lg) * 2.5) 0;
+    text-align: center;
+    /* Coins coupés pour un look futuriste */
+    clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); 
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: var(--spacing-unit);
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 1.25em;
+    margin-bottom: calc(var(--spacing-unit) * 2);
+    opacity: 0.8;
+}
+
+.btn {
+    display: inline-block;
+    /* Bouton rempli de couleur primaire */
+    background: var(--primary-color); 
+    color: var(--text-dark); /* Texte sombre sur le bouton vif */
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: var(--pill-radius); /* Look pilule */
+    font-weight: 700;
+    transition: background-color var(--transition-duration) ease, transform 0.2s ease, box-shadow var(--transition-duration) ease;
+    /* Ombre subtile, mais colorée */
+    box-shadow: 0 6px 15px rgba(0, 212, 255, var(--shadow-intensity)); 
+}
+
+.btn:hover {
+    background-color: var(--primary-light); 
+    transform: translateY(-3px) scale(1.02); /* Mouvement plus accentué */
+    box-shadow: 0 8px 20px rgba(0, 212, 255, 0.7);
+}
+
+/*==========================================================
+ 3. SECTION DE CONTENU ET CARTES (Focus sur l'arrière-plan et les bords)
+==========================================================*/
+.content {
+    padding: var(--spacing-lg) 0;
+    text-align: center;
+}
+
+.content h3 {
+    font-size: 2em;
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-color); /* Titre en Bleu Vif */
+    position: relative;
+    display: inline-block;
+}
+
+.content h3::after {
+    /* Soulignement futuriste (Néon) */
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 4px;
+    background-color: var(--primary-color);
+    bottom: -12px;
+    left: 20%;
+    border-radius: 4px;
+    box-shadow: 0 0 8px var(--primary-color); /* Effet lumineux */
+}
+
+.cards {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--bg-card); /* Fond de carte sombre */
+    color: var(--text-light);
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+    /* L'ombre devient un "halo" d'accent */
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.1); 
+    text-align: left;
+    transition: box-shadow var(--transition-duration) ease, transform var(--transition-duration) ease;
+    border-left: 5px solid transparent;
+}
+
+.card:hover {
+    /* Halo lumineux plus intense et décalage */
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+    transform: translateY(-8px); 
+    border-left-color: var(--primary-color); /* Accent Bleu Vif */
+}
+
+.card h4 {
+    color: var(--primary-color); /* Titre de carte en Bleu Vif */
+    margin-bottom: 10px;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+.card p {
+    color: var(--text-light); 
+    opacity: 0.7;
+    font-size: 0.95em;
+}
+
+/* Style de l'icône dans la carte */
+.card-icon {
+    font-size: 2em;
+    margin-bottom: var(--spacing-unit);
+    color: var(--primary-color);
+    text-shadow: 0 0 5px var(--primary-color); /* Petite lueur */
+}
+
+
+/*==========================================================
+ 4. PIED DE PAGE (FOOTER)
+==========================================================*/
+footer {
+    background-color: var(--bg-dark); /* Noir de Jais */
+    color: var(--text-light);
+    padding: var(--spacing-md) 0;
+    margin-top: 50px;
+    text-align: center;
+    border-top: 3px solid var(--primary-light); /* Ligne de séparation claire */
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.6;
+}
+
+/*==========================================================
+ 5. ADAPTATIVITÉ (MEDIA QUERIES)
+==========================================================*/
+@media (max-width: 768px) {
+    /* ... (Les styles d'adaptativité restent les mêmes que dans la base) ... */
+    .hero {
+        clip-path: none; /* Simplification de la forme sur mobile */
+    }
+}

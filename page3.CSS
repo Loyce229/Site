@@ -1,0 +1,159 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7fc; /* Arrière-plan clair */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* En-tête */
+h1 {
+    font-size: 2.5em;
+    color: #2980b9;
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 a:hover {
+    opacity: 0.8;
+}
+
+h2 {
+    font-size: 2em;
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 1.8em;
+    color: #8e44ad;
+    margin-top: 20px;
+}
+
+h4 {
+    font-size: 1.6em;
+    color: #e74c3c;
+    margin-top: 20px;
+}
+
+/* Liens */
+a {
+    color: #2980b9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #16a085;
+    text-decoration: underline;
+}
+
+/* Espacement des paragraphes */
+p {
+    font-size: 1.2em;
+    margin: 20px 0;
+    color: #555;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Listes ordonnées et non ordonnées */
+ul, ol {
+    margin-left: 30px;
+    font-size: 1.2em;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Section des images */
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05); /* Effet zoom sur l'image */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Sections */
+section {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Effets pour les drapeaux */
+ul img {
+    margin-top: 10px;
+    transition: transform 0.3s ease;
+}
+
+ul img:hover {
+    transform: scale(1.1); /* Agrandissement des drapeaux au survol */
+}
+
+/* Animation d'apparition des titres */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2, h3, h4 {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Effet de survol pour les liens */
+a:focus, a:hover {
+    color: #16a085;
+}
+
+/* Optimisation mobile */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2, h3, h4 {
+        font-size: 1.5em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    img {
+        max-width: 90%;
+    }
+}
